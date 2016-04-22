@@ -1,4 +1,4 @@
-# Ubiquitous language
+# Definitions
 
 Term | Definition
 -----|------------

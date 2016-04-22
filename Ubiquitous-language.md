@@ -8,3 +8,19 @@ Step | The work unit for tasks. A Step can have sub steps and have parameters. T
 Parameter | A parameter gives data for task completion. 
 Running State | Describes the state for a step or a task. The task's state is computed from its steps' state.
 
+## Running states
+
+State | Note
+------|-----
+TO_CONFIGURE | The initial state of a task or a step.
+READY | The task or the step are ready to go.
+STARTING |
+RUNNING | 
+STOPPING |
+STOPPED |
+ERROR |
+SUCCESS |
+
+
+
+

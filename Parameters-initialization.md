@@ -35,6 +35,6 @@ The "sort file" steps create a file of which the user doesn't care. So, the user
 * `FilepathParameterGenerator` generates a file path.
 * `PropertyParameterGenerator` gives the value of a property from a file.
 
-In the model, the generator are set by the `GENERATES` relationship.
+In the model, a parameter generator is set by the `GENERATES` relationship.
 
 ![Generator Graph](https://raw.githubusercontent.com/chrix75/domino/master/doc/images/generator_graph.png)
